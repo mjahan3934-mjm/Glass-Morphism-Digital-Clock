@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Glass Clock</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Colourful blurred shapes sit behind the glass so the blur is visible -->
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <main class="clock-card">
+    <!-- Analog face -->
+    <div class="analog" role="img" aria-label="Analog clock">
+      <div class="ticks" id="ticks"></div>
+      <div class="hand hand-hour" id="hourHand"></div>
+      <div class="hand hand-minute" id="minuteHand"></div>
+      <div class="hand hand-second" id="secondHand"></div>
+      <div class="pivot"></div>
+    </div>
+
+    <!-- Digital readout -->
+    <div class="digital" aria-live="off">
+      <div class="time">
+        <span id="hours">00</span><span class="colon">:</span><span id="minutes">00</span><span class="colon">:</span><span id="seconds">00</span>
+        <span class="period" id="period">AM</span>
+      </div>
+      <p class="date" id="date"></p>
+    </div>
+
+    <!-- 12h / 24h toggle -->
+    <div class="toggle" role="group" aria-label="Time format">
+      <button type="button" id="btn12" class="active" aria-pressed="true">12h</button>
+      <button type="button" id="btn24" aria-pressed="false">24h</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
